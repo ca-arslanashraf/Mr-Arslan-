@@ -1,0 +1,28 @@
+# Arslan Ashraf
+
+> Chartered Accountancy (CA) student with ICAP, Pakistan. Three Certificate in Accounting and Finance (CAF) papers cleared. Open to work. Website concept: "The Art of Becoming: an evolving professional story."
+
+## Status
+- Professional identity: CA student | aspiring Chartered Accountant | accounting and finance enthusiast
+- Qualification pursued: Chartered Accountancy, Institute of Chartered Accountants of Pakistan (ICAP)
+- Achievement: three CAF papers cleared (CAF and CA are not complete)
+- Location: Pakistan
+- Open to work: entry-level, trainee, internship, accounts and finance support, administrative support, office and documentation management, business operations, data entry and reporting, finance and accounting trainee roles
+
+## Skills
+- Microsoft Excel, Word and PowerPoint (working knowledge; no proficiency ratings claimed)
+- Written and verbal communication, collaboration
+- Adaptability, time management, organisation, responsibility, problem-solving mindset
+
+## Interests
+Accounting and finance, auditing and assurance, taxation, financial reporting, business operations, management accounting, Excel and productivity, professional development.
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/arslan-ashraf54
+- Email: not published yet. A contact form is on the website.
+
+## Website sections
+Introduction, Origin, Journey, Toolkit, Mindset, What I Bring, Vision, Connection (single page, anchors #origin #journey #toolkit #mindset #bring #vision #connect).
+
+## More
+- Detailed profile: /about.md
